@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — MIRACDX Backup</title>
+<meta name="description" content="Privacy policy for MIRACDX Backup, a personal backup tool. It has one user, no server, and collects nothing.">
+<style>
+  :root{
+    --ink:#12171c; --muted:#5b6670; --line:#e2e6ea; --paper:#ffffff;
+    --accent:#0f7d8f; --panel:#f6f8f9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --ink:#e7edf1; --muted:#9aa6af; --line:#2a3238; --paper:#0e1214; --panel:#161c20; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font:400 17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:56px 24px 96px}
+  h1{font-size:2rem; line-height:1.2; margin:0 0 6px; letter-spacing:-.01em}
+  .sub{color:var(--muted); margin:0 0 8px}
+  .stamp{color:var(--muted); font-size:.9rem; margin:0 0 34px}
+  h2{font-size:1.15rem; margin:38px 0 10px; letter-spacing:-.005em}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px; padding-left:22px}
+  li{margin:0 0 8px}
+  strong{font-weight:600}
+  .lede{
+    background:var(--panel); border:1px solid var(--line); border-radius:10px;
+    padding:18px 20px; margin:0 0 10px;
+  }
+  table{border-collapse:collapse; width:100%; margin:10px 0 18px; font-size:.96rem}
+  th,td{border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top}
+  th{background:var(--panel); font-weight:600}
+  hr{border:0; border-top:1px solid var(--line); margin:52px 0 0}
+  a{color:var(--accent)}
+  .foot{color:var(--muted); font-size:.9rem; margin-top:40px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>MIRACDX Backup</h1>
+  <p class="sub">Privacy Policy · Gizlilik Politikası</p>
+  <p class="stamp">Version 1.0 — 3 October 2026</p>
+
+  <!-- ─────────────────────────────── ENGLISH ─────────────────────────────── -->
+  <h2>English</h2>
+
+  <div class="lede">
+    <p style="margin:0">
+      MIRACDX Backup is a personal tool with <strong>exactly one user</strong>: its author.
+      It has no server, no account system, no analytics and no advertising. It collects
+      nothing about anyone, because there is nobody else and nowhere to put it.
+    </p>
+  </div>
+
+  <h2>What it is</h2>
+  <p>
+    A scheduled backup program that runs on one Windows computer. Once a week it packs the
+    author's own files into a compressed archive, checks that the archive is readable, and
+    copies it to a USB stick and to the author's own cloud storage. The file transfer is
+    performed by <a href="https://rclone.org/">rclone</a>, an open-source tool.
+  </p>
+
+  <h2>What it accesses, and why</h2>
+  <table>
+    <tr><th>Permission</th><th>Why it is needed</th></tr>
+    <tr>
+      <td>Google Drive</td>
+      <td>To write one backup archive into one folder of the author's own Drive, and to read
+          that file's checksum back in order to prove the upload was not corrupted.</td>
+    </tr>
+  </table>
+  <p>
+    Nothing is read from Drive beyond the backup folder the program itself created. No file
+    belonging to anyone else is ever touched, because the program signs in as one person and
+    acts only inside that person's own storage.
+  </p>
+
+  <h2>What is stored, and where</h2>
+  <ul>
+    <li><strong>The backup archives</strong> — on the author's computer, on a USB stick, and in
+        the author's own cloud account. Nowhere else.</li>
+    <li><strong>The access token</strong> — written by rclone into its configuration file on
+        that one computer. It is never transmitted anywhere except to the provider it belongs
+        to, and it is not included in the backups.</li>
+    <li><strong>Nothing else.</strong> There is no database, no log server, no telemetry and no
+        third party. There is no place for your data because there is no "you" — this
+        application has one user.</li>
+  </ul>
+
+  <h2>Sharing</h2>
+  <p>
+    No data is sold, shared, transferred or disclosed to anyone, for any purpose. The only
+    network traffic is between one computer and the cloud account of the person operating it.
+  </p>
+
+  <h2>Withdrawing access</h2>
+  <p>
+    Access can be revoked at any time from the Google Account page, under
+    <em>Security → Third-party apps with account access</em>. Revoking it stops the uploads
+    immediately; the local and USB copies are unaffected.
+  </p>
+
+  <h2>Contact</h2>
+  <p>Emre Mir — <a href="mailto:emremirekinci@gmail.com">emremirekinci@gmail.com</a></p>
+
+  <hr>
+
+  <!-- ─────────────────────────────── TÜRKÇE ─────────────────────────────── -->
+  <h2>Türkçe</h2>
+
+  <div class="lede">
+    <p style="margin:0">
+      MIRACDX Backup, <strong>tek kullanıcısı</strong> kendi yazarı olan kişisel bir araçtır.
+      Sunucusu, hesap sistemi, analitiği ve reklamı yoktur. Kimse hakkında hiçbir şey
+      toplamaz; çünkü başka kullanıcı da yoktur, verinin konulacağı bir yer de.
+    </p>
+  </div>
+
+  <h2>Nedir</h2>
+  <p>
+    Tek bir Windows bilgisayarda çalışan, zamanlanmış bir yedekleme programıdır. Haftada bir
+    kez yazarın kendi dosyalarını sıkıştırılmış bir arşive koyar, arşivin okunabilir olduğunu
+    sınar ve bir USB belleğe ve yazarın kendi bulut hesabına kopyalar. Dosya aktarımını açık
+    kaynaklı <a href="https://rclone.org/">rclone</a> yapar.
+  </p>
+
+  <h2>Neye erişir, neden</h2>
+  <table>
+    <tr><th>İzin</th><th>Neden gerekli</th></tr>
+    <tr>
+      <td>Google Drive</td>
+      <td>Yazarın kendi Drive'ındaki tek bir klasöre tek bir yedek arşivi yazmak ve yüklemenin
+          bozulmadığını kanıtlamak için o dosyanın sağlama toplamını geri okumak.</td>
+    </tr>
+  </table>
+  <p>
+    Programın kendi oluşturduğu yedek klasörü dışında Drive'dan hiçbir şey okunmaz. Başkasına
+    ait hiçbir dosyaya dokunulmaz; program tek bir kişi olarak oturum açar ve yalnızca o
+    kişinin kendi alanı içinde iş yapar.
+  </p>
+
+  <h2>Ne saklanır, nerede</h2>
+  <ul>
+    <li><strong>Yedek arşivleri</strong> — yazarın bilgisayarında, bir USB bellekte ve yazarın
+        kendi bulut hesabında. Başka hiçbir yerde.</li>
+    <li><strong>Erişim anahtarı (token)</strong> — rclone tarafından o tek bilgisayardaki
+        yapılandırma dosyasına yazılır. Ait olduğu sağlayıcı dışında hiçbir yere iletilmez ve
+        yedeklerin içine girmez.</li>
+    <li><strong>Başka hiçbir şey.</strong> Veritabanı, kayıt sunucusu, telemetri veya üçüncü
+        taraf yoktur.</li>
+  </ul>
+
+  <h2>Paylaşım</h2>
+  <p>
+    Hiçbir veri satılmaz, paylaşılmaz, aktarılmaz veya açıklanmaz. Ağ üzerindeki tek trafik,
+    bir bilgisayar ile onu kullanan kişinin kendi bulut hesabı arasındadır.
+  </p>
+
+  <h2>Erişimi geri alma</h2>
+  <p>
+    Erişim istenildiği an Google Hesabı sayfasından <em>Güvenlik → Hesap erişimi olan üçüncü
+    taraf uygulamalar</em> bölümünden iptal edilebilir. İptal yüklemeleri hemen durdurur;
+    yereldeki ve USB'deki kopyalar etkilenmez.
+  </p>
+
+  <h2>İletişim</h2>
+  <p>Emre Mir — <a href="mailto:emremirekinci@gmail.com">emremirekinci@gmail.com</a></p>
+
+  <p class="foot">MIR ACADEMY · mir-academy.github.io</p>
+
+</div>
+</body>
+</html>

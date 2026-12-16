@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — MIRACDX BOARD</title>
+<meta name="description" content="Privacy policy for the MIRACDX BOARD Android application.">
+<style>
+  :root{
+    --ink:#12171c; --muted:#5b6670; --line:#e2e6ea; --paper:#ffffff;
+    --accent:#0f7d8f; --panel:#f6f8f9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --ink:#e7edf1; --muted:#9aa6af; --line:#2a3238; --paper:#0e1214; --panel:#161c20; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font:400 17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:56px 24px 96px}
+  h1{font-size:2rem; line-height:1.2; margin:0 0 6px; letter-spacing:-.01em}
+  .sub{color:var(--muted); margin:0 0 8px}
+  .stamp{color:var(--muted); font-size:.9rem; margin:0 0 34px}
+  h2{font-size:1.15rem; margin:38px 0 10px; letter-spacing:-.005em}
+  p,li{margin:0 0 12px}
+  ul{padding-left:22px}
+  a{color:var(--accent)}
+  .lead{
+    border-left:3px solid var(--accent); background:var(--panel);
+    padding:16px 18px; margin:0 0 30px; border-radius:0 8px 8px 0;
+  }
+  .lead p{margin:0}
+  table{border-collapse:collapse; width:100%; margin:14px 0 20px; font-size:.95rem}
+  th,td{border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top}
+  th{background:var(--panel); font-weight:600}
+  .tabs{display:flex; gap:8px; margin:0 0 30px}
+  .tabs button{
+    font:600 14px/1 inherit; padding:9px 16px; border-radius:999px; cursor:pointer;
+    border:1px solid var(--line); background:transparent; color:var(--muted);
+  }
+  .tabs button[aria-selected="true"]{background:var(--accent); border-color:var(--accent); color:#fff}
+  [hidden]{display:none !important}
+  footer{margin-top:52px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem}
+  code{background:var(--panel); padding:1px 5px; border-radius:4px; font-size:.9em}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>MIRACDX BOARD</h1>
+  <p class="sub">Privacy Policy · Gizlilik Politikası</p>
+  <p class="stamp">Version 1.1 — 5 September 2026</p>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-en" aria-controls="en" aria-selected="true">English</button>
+    <button role="tab" id="tab-tr" aria-controls="tr" aria-selected="false">Türkçe</button>
+  </div>
+
+  <!-- ───────────────────────── EN ───────────────────────── -->
+  <section id="en" role="tabpanel" aria-labelledby="tab-en">
+
+    <div class="lead">
+      <p><strong>MIRACDX BOARD has no account, no sign-in, no analytics and no advertising.
+      It collects nothing about you and sends nothing anywhere about you.</strong> Everything
+      below explains the one exception — the network requests the app makes on your behalf,
+      because a dashboard that shows news has to fetch news.</p>
+    </div>
+
+    <h2>What we store</h2>
+    <p>Your settings — chosen feeds, colours, layout, bookmarks, world clocks — are saved
+    <strong>on your device only</strong>, in the app's own local storage. They are never
+    uploaded. Android's cloud backup and device-to-device transfer are both switched off
+    for this app on purpose, so your configuration does not leave the phone even by
+    accident.</p>
+    <p>There is no server behind this app. We do not have a database with anything of yours
+    in it, because there is no place for one.</p>
+
+    <h2>Location</h2>
+    <p>The weather panel can show conditions where you are. If you tap it, Android asks
+    your permission for <strong>approximate location</strong> — never precise. That
+    approximate position is used once, immediately, to ask a weather service what the
+    weather is there. It is not stored, not logged and not sent anywhere else.</p>
+    <p><strong>You can refuse, and the app keeps working.</strong> The weather panel simply
+    shows "Location off" and everything else behaves normally.</p>
+
+    <h2>Network requests the app makes</h2>
+    <p>When the app loads a feed, <strong>your phone talks to that publisher directly</strong>.
+    There is no intermediary server of ours, and no third-party proxy, in between. Those
+    publishers can see the same thing any website sees when you visit it: an IP address and
+    a request. We do not receive that information and could not read it if we wanted to.</p>
+    <table>
+      <tr><th>Who</th><th>Why they are contacted</th><th>When</th></tr>
+      <tr><td>The news sites and blogs in your feed list</td><td>To fetch their public RSS feeds</td><td>When the app refreshes</td></tr>
+      <tr><td>A public weather service</td><td>To answer "what is the weather at this approximate place"</td><td>Only if you enable weather</td></tr>
+      <tr><td>TradingView</td><td>Their market widgets, which run inside the markets panel</td><td>While the markets panel is on screen</td></tr>
+      <tr><td>YouTube</td><td>To read the public feed of a channel</td><td>Only for channels you add yourself</td></tr>
+      <tr><td>A public quotations service</td><td>The quote of the day, if that panel is on</td><td>When the app refreshes</td></tr>
+    </table>
+    <p>Nothing in that list is chosen by us on your behalf except the market widgets and the
+    weather and quotation services. Every feed is one you added or kept.</p>
+
+    <h2>What the app does not do</h2>
+    <ul>
+      <li>No advertising, and no advertising identifier is read.</li>
+      <li>No analytics, crash reporting or usage tracking of any kind. There is no SDK in
+          this app that reports anything to anyone.</li>
+      <li>No contacts, photos, microphone, camera, files or call data — the app does not
+          ask for those permissions and cannot use them.</li>
+      <li>Nothing is sold or shared, because nothing is collected.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The app is not directed at children and collects no personal data from anyone,
+    including children. It does show news headlines from third-party publishers, whose
+    content we do not control.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the version and date at the top of this page change with it,
+    and the updated policy is published here before the app version that relies on it.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+
+  </section>
+
+  <!-- ───────────────────────── TR ───────────────────────── -->
+  <section id="tr" role="tabpanel" aria-labelledby="tab-tr" hidden>
+
+    <div class="lead">
+      <p><strong>MIRACDX BOARD'da hesap, giriş, analiz aracı ve reklam yoktur.
+      Sizinle ilgili hiçbir veri toplamaz ve hiçbir yere göndermez.</strong> Aşağıdaki
+      metin tek istisnayı açıklar: uygulamanın sizin adınıza yaptığı ağ istekleri — çünkü
+      haber gösteren bir panonun haberi bir yerden alması gerekir.</p>
+    </div>
+
+    <h2>Nelerin saklandığı</h2>
+    <p>Ayarlarınız — seçtiğiniz kaynaklar, renkler, yerleşim, yer imleri, dünya saatleri —
+    <strong>yalnızca cihazınızda</strong>, uygulamanın kendi yerel deposunda tutulur.
+    Hiçbir zaman yüklenmez. Android'in bulut yedeklemesi ve cihazdan cihaza aktarımı bu
+    uygulama için bilerek kapatılmıştır; böylece yapılandırmanız yanlışlıkla bile telefondan
+    çıkmaz.</p>
+    <p>Bu uygulamanın arkasında bir sunucu yoktur. Size ait bir şey barındıran bir
+    veritabanımız yok, çünkü olacağı bir yer yok.</p>
+
+    <h2>Konum</h2>
+    <p>Hava durumu paneli bulunduğunuz yerin havasını gösterebilir. Dokunduğunuzda Android
+    sizden <strong>yaklaşık konum</strong> izni ister — kesin konum asla istenmez. Bu
+    yaklaşık konum bir kez, o anda, bir hava durumu servisine "burada hava nasıl" diye
+    sormak için kullanılır. Saklanmaz, kaydedilmez, başka hiçbir yere gönderilmez.</p>
+    <p><strong>Reddedebilirsiniz ve uygulama çalışmaya devam eder.</strong> Hava paneli
+    yalnızca "Konum kapalı" yazar, geri kalan her şey normal çalışır.</p>
+
+    <h2>Uygulamanın yaptığı ağ istekleri</h2>
+    <p>Uygulama bir akışı yüklerken <strong>telefonunuz doğrudan o yayıncıyla konuşur</strong>.
+    Arada bize ait bir sunucu ya da üçüncü taraf bir vekil sunucu yoktur. O yayıncılar,
+    herhangi bir siteyi ziyaret ettiğinizde o sitenin gördüğü şeyi görür: bir IP adresi ve
+    bir istek. Bu bilgi bize ulaşmaz; istesek de okuyamayız.</p>
+    <table>
+      <tr><th>Kim</th><th>Neden bağlanılır</th><th>Ne zaman</th></tr>
+      <tr><td>Kaynak listenizdeki haber siteleri ve bloglar</td><td>Herkese açık RSS akışlarını almak için</td><td>Uygulama yenilendiğinde</td></tr>
+      <tr><td>Herkese açık bir hava durumu servisi</td><td>"Bu yaklaşık konumda hava nasıl" sorusuna yanıt için</td><td>Yalnızca havayı açtıysanız</td></tr>
+      <tr><td>TradingView</td><td>Piyasa panelinin içinde çalışan kendi araçları</td><td>Piyasa paneli ekrandayken</td></tr>
+      <tr><td>YouTube</td><td>Bir kanalın herkese açık akışını okumak için</td><td>Yalnızca kendi eklediğiniz kanallar için</td></tr>
+      <tr><td>Herkese açık bir alıntı servisi</td><td>Günün sözü, o panel açıksa</td><td>Uygulama yenilendiğinde</td></tr>
+    </table>
+
+    <h2>Uygulamanın yapmadıkları</h2>
+    <ul>
+      <li>Reklam yok; reklam kimliği okunmaz.</li>
+      <li>Hiçbir analiz, çökme raporu veya kullanım takibi yok. Bu uygulamada birine bir şey
+          bildiren hiçbir SDK bulunmuyor.</li>
+      <li>Rehber, fotoğraf, mikrofon, kamera, dosya veya arama verisi yok — uygulama bu
+          izinleri istemez, kullanamaz.</li>
+      <li>Hiçbir şey satılmaz veya paylaşılmaz, çünkü hiçbir şey toplanmaz.</li>
+    </ul>
+
+    <h2>Çocuklar</h2>
+    <p>Uygulama çocuklara yönelik değildir ve çocuklar dâhil hiç kimseden kişisel veri
+    toplamaz. Üçüncü taraf yayıncıların haber başlıklarını gösterir; bu içerik bizim
+    denetimimizde değildir.</p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu politika değişirse sayfanın başındaki sürüm ve tarih de değişir; güncel politika,
+    ona dayanan uygulama sürümünden önce burada yayımlanır.</p>
+
+    <h2>İletişim</h2>
+    <p>Bu politikayla ilgili sorular: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+
+  </section>
+
+  <footer>MIRACDX BOARD · MIRACDX LABS</footer>
+</div>
+
+<script>
+(function(){
+  var tabs=[document.getElementById('tab-en'),document.getElementById('tab-tr')];
+  var panes=[document.getElementById('en'),document.getElementById('tr')];
+  function pick(i){
+    tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i?'true':'false');});
+    panes.forEach(function(p,j){p.hidden=(j!==i);});
+    try{document.documentElement.lang=(i===1?'tr':'en');}catch(e){}
+  }
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){pick(i);});});
+  // Open in the reader's own language, without asking anyone anything.
+  try{ if((navigator.language||'').toLowerCase().indexOf('tr')===0) pick(1); }catch(e){}
+})();
+</script>
+</body>
+</html>
